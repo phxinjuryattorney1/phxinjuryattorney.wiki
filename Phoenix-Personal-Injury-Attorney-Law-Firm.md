@@ -1,5 +1,7 @@
 **Address**:
+
 2417 North 24th St. Suite 2
+
 Phoenix, AZ 85008
 
 **Website**:    	[https://www.phxinjuryattorney.com/](https://www.phxinjuryattorney.com/)
